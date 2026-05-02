@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eternal Elegance by Abdul – Moissanite Rings & Pendants</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D08A;
+    --gold-pale: #F5EDD0;
+    --cream: #FAF7F2;
+    --charcoal: #1A1A1A;
+    --mid: #4A4440;
+    --soft: #8A7E76;
+    --white: #FFFFFF;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE TEXTURE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.4;
+  }
+
+  /* ── HEADER ── */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.4rem 3rem;
+    background: rgba(250,247,242,0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: var(--charcoal);
+    text-transform: uppercase;
+  }
+  .logo span { color: var(--gold); font-style: italic; }
+
+  nav { display: flex; gap: 2.5rem; align-items: center; }
+  nav a {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mid);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  nav a:hover { color: var(--gold); }
+
+  .btn-nav {
+    background: var(--gold);
+    color: var(--white) !important;
+    padding: 0.6rem 1.4rem;
+    border-radius: 0;
+    font-size: 0.68rem !important;
+    letter-spacing: 0.22em;
+  }
+  .btn-nav:hover { background: var(--charcoal) !important; color: var(--white) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 4rem 6rem 5rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    width: 2.5rem;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.2rem, 5vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.05;
+    color: var(--charcoal);
+    margin-bottom: 1.8rem;
+  }
+  .hero-title em { font-style: italic; color: var(--gold); }
+
+  .hero-sub {
+    font-size: 0.88rem;
+    line-height: 1.9;
+    color: var(--soft);
+    max-width: 380px;
+    margin-bottom: 3rem;
+    font-weight: 300;
+  }
+
+  .hero-ctas { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--charcoal);
+    color: var(--white);
+    padding: 1rem 2.4rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s, transform 0.2s;
+  }
+  .btn-primary:hover { background: var(--gold); transform: translateY(-2px); }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--charcoal);
+    padding: 1rem 2.4rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    border: 1px solid var(--charcoal);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+  .btn-outline:hover { background: var(--charcoal); color: var(--white); }
+
+  .hero-right {
+    background: var(--charcoal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-gem {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Animated gem SVG */
+  .gem-svg {
+    width: 260px;
+    height: 260px;
+    animation: gemFloat 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 40px rgba(201,168,76,0.5));
+  }
+  @keyframes gemFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-14px) rotate(3deg); }
+  }
+
+  .hero-right::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(201,168,76,0.18) 0%, transparent 70%);
+  }
+
+  /* Sparkle dots */
+  .sparkle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--gold-light);
+    border-radius: 50%;
+    animation: sparkleAnim 3s ease-in-out infinite;
+  }
+  .sparkle:nth-child(1) { top: 20%; left: 20%; animation-delay: 0s; }
+  .sparkle:nth-child(2) { top: 70%; left: 75%; animation-delay: 0.8s; }
+  .sparkle:nth-child(3) { top: 30%; left: 80%; animation-delay: 1.5s; }
+  .sparkle:nth-child(4) { top: 80%; left: 25%; animation-delay: 2s; }
+  .sparkle:nth-child(5) { top: 55%; left: 10%; animation-delay: 0.4s; }
+  @keyframes sparkleAnim {
+    0%, 100% { opacity: 0; transform: scale(0); }
+    50% { opacity: 1; transform: scale(1); }
+  }
+
+  .hero-badge {
+    position: absolute;
+    bottom: 3rem;
+    right: 3rem;
+    background: var(--gold);
+    color: var(--white);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.5;
+    animation: badgeSpin 12s linear infinite;
+  }
+  @keyframes badgeSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  .hero-badge-inner { animation: badgeSpin 12s linear infinite reverse; }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--charcoal);
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    padding: 2.5rem 3rem;
+  }
+  .stat {
+    text-align: center;
+    padding: 0 4rem;
+    border-right: 1px solid rgba(255,255,255,0.08);
+    color: var(--white);
+  }
+  .stat:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    display: block;
+    margin-top: 0.3rem;
+  }
+
+  /* ── SECTION SHARED ── */
+  section { padding: 7rem 5rem; }
+
+  .section-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .section-eyebrow::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, var(--gold-light), transparent);
+    max-width: 80px;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3.5vw, 3.2rem);
+    font-weight: 300;
+    line-height: 1.15;
+    margin-bottom: 1.2rem;
+  }
+  .section-title em { font-style: italic; color: var(--gold); }
+
+  /* ── WHY MOISSANITE ── */
+  .why {
+    background: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .why-text p {
+    font-size: 0.9rem;
+    line-height: 1.9;
+    color: var(--soft);
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+  }
+
+  .why-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .feature-card {
+    padding: 1.5rem;
+    border: 1px solid var(--gold-pale);
+    background: var(--cream);
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .feature-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+  .feature-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+  }
+  .feature-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-bottom: 0.3rem;
+  }
+  .feature-desc {
+    font-size: 0.78rem;
+    color: var(--soft);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* Visual gem comparison */
+  .why-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .compare-card {
+    padding: 2rem;
+    border-left: 3px solid var(--gold);
+    background: var(--cream);
+    position: relative;
+  }
+  .compare-card.dim { border-left-color: #ccc; opacity: 0.6; }
+  .compare-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--soft);
+    margin-bottom: 0.5rem;
+  }
+  .compare-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: var(--charcoal);
+    margin-bottom: 0.8rem;
+  }
+  .compare-price {
+    font-size: 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    color: var(--gold);
+  }
+  .compare-price small {
+    font-size: 0.75rem;
+    color: var(--soft);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+  }
+  .compare-stars {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    margin-top: 0.4rem;
+  }
+  .vs-divider {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: var(--soft);
+    font-style: italic;
+  }
+
+  /* ── PRODUCTS ── */
+  .products { background: var(--cream); }
+
+  .products-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  .products-header .section-eyebrow { justify-content: center; }
+  .products-header .section-eyebrow::after { display: none; }
+  .products-header .section-eyebrow::before {
+    content: '';
+    flex: 0 0 80px;
+    height: 1px;
+    background: linear-gradient(to left, var(--gold-light), transparent);
+  }
+
+  .product-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-bottom: 3.5rem;
+    border-bottom: 1px solid var(--gold-pale);
+  }
+  .tab {
+    padding: 0.8rem 2.5rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: var(--soft);
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s;
+    margin-bottom: -1px;
+    font-family: 'Jost', sans-serif;
+  }
+  .tab.active { color: var(--gold); border-bottom-color: var(--gold); }
+  .tab:hover { color: var(--charcoal); }
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .product-card {
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+  }
+  .product-card:hover { transform: translateY(-8px); box-shadow: 0 20px 60px rgba(26,26,26,0.12); }
+
+  .product-img {
+    height: 260px;
+    background: var(--charcoal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* SVG ring illustration */
+  .product-gem-wrap svg {
+    width: 130px;
+    height: 130px;
+    filter: drop-shadow(0 0 20px rgba(201,168,76,0.6));
+    transition: filter 0.4s, transform 0.4s;
+  }
+  .product-card:hover .product-gem-wrap svg {
+    filter: drop-shadow(0 0 35px rgba(201,168,76,0.9));
+    transform: scale(1.08) rotate(5deg);
+  }
+
+  .product-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: var(--gold);
+    color: var(--white);
+    font-size: 0.58rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.7rem;
+  }
+
+  .product-info { padding: 1.5rem; }
+  .product-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-bottom: 0.3rem;
+  }
+  .product-meta {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: var(--soft);
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+  }
+  .product-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .product-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: var(--gold);
+  }
+  .product-price s {
+    font-size: 0.9rem;
+    color: var(--soft);
+    text-decoration: line-through;
+    margin-left: 0.3rem;
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+  }
+  .btn-cart {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--charcoal);
+    background: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+  }
+  .btn-cart:hover { background: var(--charcoal); color: var(--white); }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    background: var(--charcoal);
+    color: var(--white);
+    text-align: center;
+    padding: 7rem 5rem;
+  }
+  .testimonials .section-title { color: var(--white); }
+  .testimonials .section-eyebrow { justify-content: center; }
+  .testimonials .section-eyebrow::after { display: none; }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+  .testi-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 2.5rem;
+    text-align: left;
+    transition: border-color 0.3s;
+  }
+  .testi-card:hover { border-color: var(--gold); }
+  .testi-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: var(--gold-light);
+    margin-bottom: 1rem;
+  }
+  .testi-text {
+    font-size: 0.85rem;
+    line-height: 1.85;
+    color: rgba(255,255,255,0.65);
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+  }
+  .testi-stars { color: var(--gold); font-size: 0.75rem; margin-bottom: 0.8rem; }
+  .testi-name {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+  }
+
+  /* ── HOW IT WORKS ── */
+  .how {
+    background: var(--white);
+    text-align: center;
+  }
+  .how-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+    position: relative;
+  }
+  .how-steps::before {
+    content: '';
+    position: absolute;
+    top: 3rem;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold-pale), var(--gold), var(--gold-pale), transparent);
+  }
+  .step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+  .step-num {
+    width: 60px;
+    height: 60px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    background: var(--white);
+    position: relative;
+    z-index: 1;
+  }
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    color: var(--charcoal);
+    margin-bottom: 0.6rem;
+  }
+  .step-desc {
+    font-size: 0.8rem;
+    color: var(--soft);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ── PROMISE BANNER ── */
+  .promise {
+    background: linear-gradient(135deg, var(--gold) 0%, #A8893A 50%, var(--gold) 100%);
+    background-size: 200% 200%;
+    animation: gradientShift 6s ease infinite;
+    padding: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .promise-text { color: var(--white); }
+  .promise-text h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+  }
+  .promise-text p {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    font-weight: 300;
+  }
+
+  .promise-perks {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+  .perk {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--white);
+  }
+  .perk-icon { font-size: 1.8rem; }
+  .perk-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.9;
+    line-height: 1.5;
+  }
+
+  /* ── NEWSLETTER ── */
+  .newsletter {
+    background: var(--cream);
+    text-align: center;
+    padding: 6rem 5rem;
+  }
+  .newsletter p {
+    font-size: 0.9rem;
+    color: var(--soft);
+    font-weight: 300;
+    max-width: 400px;
+    margin: 1.2rem auto 2.5rem;
+    line-height: 1.8;
+  }
+  .newsletter-form {
+    display: flex;
+    max-width: 440px;
+    margin: 0 auto;
+    border: 1px solid var(--charcoal);
+  }
+  .newsletter-form input {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    border: none;
+    background: var(--white);
+    font-size: 0.8rem;
+    font-family: 'Jost', sans-serif;
+    color: var(--charcoal);
+    outline: none;
+    letter-spacing: 0.05em;
+  }
+  .newsletter-form input::placeholder { color: var(--soft); }
+  .newsletter-form button {
+    background: var(--charcoal);
+    color: var(--white);
+    border: none;
+    padding: 1rem 1.8rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: 'Jost', sans-serif;
+    transition: background 0.3s;
+  }
+  .newsletter-form button:hover { background: var(--gold); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--charcoal);
+    color: rgba(255,255,255,0.5);
+    padding: 5rem 5rem 2.5rem;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 4rem;
+  }
+
+  .footer-brand .logo { font-size: 1.1rem; color: var(--white); }
+  .footer-brand p {
+    font-size: 0.8rem;
+    line-height: 1.8;
+    margin-top: 1rem;
+    font-weight: 300;
+  }
+  .footer-brand .socials { display: flex; gap: 0.8rem; margin-top: 1.5rem; }
+  .social-btn {
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.4);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .social-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+  .footer-col h4 {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.7rem; }
+  .footer-col ul li a {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+    transition: color 0.3s;
+    font-weight: 300;
+  }
+  .footer-col ul li a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    background: var(--charcoal);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 1.5rem 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.25);
+  }
+  .footer-bottom a { color: rgba(255,255,255,0.25); text-decoration: none; }
+  .footer-bottom a:hover { color: var(--gold); }
+
+  /* ── SCROLL ANIMATIONS ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── MOBILE ── */
+  @media (max-width: 900px) {
+    header { padding: 1rem 1.5rem; }
+    nav { display: none; }
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-left { padding: 8rem 2rem 4rem; }
+    .hero-right { min-height: 50vw; }
+    section { padding: 5rem 2rem; }
+    .why, .product-grid, .testi-grid, .how-steps, footer { grid-template-columns: 1fr; gap: 2rem; }
+    .stats-bar { flex-wrap: wrap; }
+    .stat { padding: 1rem 2rem; }
+    .promise { padding: 3rem 2rem; }
+    .how-steps::before { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Eternal <span>Elegance</span> <br><small style="font-size:0.6em;letter-spacing:0.25em;color:var(--soft);font-style:normal;">BY ABDUL</small></div>
+  <nav>
+    <a href="#products">Collections</a>
+    <a href="#why">About Moissanite</a>
+    <a href="#how">How It Works</a>
+    <a href="#contact" class="btn-nav">Shop Now</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Diamond Brilliance, Honest Price</div>
+    <h1 class="hero-title">
+      Luxury<br>
+      <em>Moissanite</em><br>
+      Rings &amp; Pendants
+    </h1>
+    <p class="hero-sub">
+      Experience the fire and brilliance of premium moissanite — ethically sourced, exquisitely crafted, and priced for real life. Every piece tells your story without breaking the bank.
+    </p>
+    <div class="hero-ctas">
+      <a href="#products" class="btn-primary">Explore Collection</a>
+      <a href="#why" class="btn-outline">Learn More</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="hero-gem">
+      <!-- Animated Gem SVG -->
+      <svg class="gem-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="gemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#F5EDD0"/>
+            <stop offset="30%" style="stop-color:#E8D08A"/>
+            <stop offset="60%" style="stop-color:#C9A84C"/>
+            <stop offset="100%" style="stop-color:#8B6914"/>
+          </linearGradient>
+          <linearGradient id="gemGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.8"/>
+            <stop offset="100%" style="stop-color:#C9A84C;stop-opacity:0.3"/>
+          </linearGradient>
+        </defs>
+        <!-- Gem shape - brilliant cut diamond style -->
+        <polygon points="100,20 155,65 175,100 155,135 100,180 45,135 25,100 45,65" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="1"/>
+        <polygon points="100,20 155,65 100,100" fill="url(#gemGrad2)" opacity="0.7"/>
+        <polygon points="155,65 175,100 100,100" fill="#A8893A" opacity="0.5"/>
+        <polygon points="175,100 155,135 100,100" fill="#C9A84C" opacity="0.6"/>
+        <polygon points="155,135 100,180 100,100" fill="#8B6914" opacity="0.7"/>
+        <polygon points="100,180 45,135 100,100" fill="#C9A84C" opacity="0.5"/>
+        <polygon points="45,135 25,100 100,100" fill="#E8D08A" opacity="0.4"/>
+        <polygon points="25,100 45,65 100,100" fill="#F5EDD0" opacity="0.6"/>
+        <polygon points="45,65 100,20 100,100" fill="#FFFFFF" opacity="0.3"/>
+        <!-- Center facet lines -->
+        <line x1="100" y1="20" x2="100" y2="100" stroke="#E8D08A" stroke-width="0.5" opacity="0.5"/>
+        <line x1="155" y1="65" x2="100" y2="100" stroke="#E8D08A" stroke-width="0.5" opacity="0.5"/>
+        <line x1="175" y1="100" x2="100" y2="100" stroke="#E8D08A" stroke-width="0.5" opacity="0.5"/>
+        <line x1="155" y1="135" x2="100" y2="100" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+        <line x1="100" y1="180" x2="100" y2="100" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+        <line x1="45" y1="135" x2="100" y2="100" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+        <line x1="25" y1="100" x2="100" y2="100" stroke="#E8D08A" stroke-width="0.5" opacity="0.5"/>
+        <line x1="45" y1="65" x2="100" y2="100" stroke="#E8D08A" stroke-width="0.5" opacity="0.5"/>
+        <!-- Inner ring highlight -->
+        <circle cx="100" cy="100" r="18" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.4"/>
+      </svg>
+    </div>
+    <div class="hero-badge">
+      <div class="hero-badge-inner">
+        <div>Best</div>
+        <div>Price</div>
+        <div>★</div>
+        <div>Guaranteed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat reveal">
+    <span class="stat-num">2,000+</span>
+    <span class="stat-label">Happy Customers</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-num">150+</span>
+    <span class="stat-label">Unique Designs</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-num">9.5/10</span>
+    <span class="stat-label">Mohs Hardness</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-num">2.4×</span>
+    <span class="stat-label">More Brilliant</span>
+  </div>
+</div>
+
+<!-- WHY MOISSANITE -->
+<section class="why" id="why">
+  <div class="why-text">
+    <div class="section-eyebrow">The Smarter Gem</div>
+    <h2 class="section-title reveal">Why Choose <em>Moissanite?</em></h2>
+    <p class="reveal">Moissanite was first discovered in a meteor crater — a gem literally born from the stars. Today, lab-created moissanite offers the same extraordinary fire and brilliance as diamonds, at a fraction of the cost.</p>
+    <p class="reveal">At Eternal Elegance by Abdul, we believe luxury should be accessible. Our moissanite pieces are indistinguishable to the naked eye from diamonds, yet far more affordable — and always conflict-free.</p>
+    <div class="why-features">
+      <div class="feature-card reveal">
+        <div class="feature-icon">💎</div>
+        <div class="feature-title">Exceptional Brilliance</div>
+        <div class="feature-desc">2.4× the fire of a diamond. Every angle catches the light.</div>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🌿</div>
+        <div class="feature-title">Ethically Sourced</div>
+        <div class="feature-desc">100% lab-created — no mining, no conflict, no compromise.</div>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💪</div>
+        <div class="feature-title">Incredibly Durable</div>
+        <div class="feature-desc">9.5 on the Mohs scale. Built to last a lifetime and beyond.</div>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💸</div>
+        <div class="feature-title">Truly Affordable</div>
+        <div class="feature-desc">90% less than diamonds. Your budget goes so much further.</div>
+      </div>
+    </div>
+  </div>
+  <div class="why-visual reveal">
+    <div class="compare-card">
+      <div class="compare-label">Eternal Elegance Choice</div>
+      <div class="compare-name">Moissanite ✦</div>
+      <div class="compare-price">From $49 <small>per carat</small></div>
+      <div class="compare-stars">★★★★★ Conflict-free · Lab-grown · Stunning</div>
+    </div>
+    <div class="vs-divider">vs.</div>
+    <div class="compare-card dim">
+      <div class="compare-label">Traditional Option</div>
+      <div class="compare-name">Diamond</div>
+      <div class="compare-price" style="color:var(--soft);">$3,000+ <small>per carat</small></div>
+      <div class="compare-stars" style="color:#ccc;">★★★★☆ Mined · Expensive · Similar look</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="products-header">
+    <div class="section-eyebrow">Handcrafted for You</div>
+    <h2 class="section-title reveal">Our <em>Collections</em></h2>
+  </div>
+
+  <div class="product-tabs">
+    <button class="tab active" onclick="filterProducts('all', this)">All Pieces</button>
+    <button class="tab" onclick="filterProducts('ring', this)">Rings</button>
+    <button class="tab" onclick="filterProducts('pendant', this)">Pendants</button>
+    <button class="tab" onclick="filterProducts('set', this)">Sets</button>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+
+    <!-- Card 1: Solitaire Ring -->
+    <div class="product-card reveal" data-cat="ring">
+      <div class="product-img">
+        <div class="product-gem-wrap">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <!-- Ring band -->
+            <ellipse cx="70" cy="105" rx="40" ry="10" fill="none" stroke="#C9A84C" stroke-width="4"/>
+            <rect x="30" y="70" width="80" height="35" rx="0" fill="none" stroke="#C9A84C" stroke-width="4"/>
+            <ellipse cx="70" cy="70" rx="40" ry="10" fill="none" stroke="#C9A84C" stroke-width="4"/>
+            <!-- Setting prongs -->
+            <line x1="62" y1="70" x2="58" y2="52" stroke="#C9A84C" stroke-width="2"/>
+            <line x1="78" y1="70" x2="82" y2="52" stroke="#C9A84C" stroke-width="2"/>
+            <line x1="56" y1="73" x2="45" y2="60" stroke="#C9A84C" stroke-width="2"/>
+            <line x1="84" y1="73" x2="95" y2="60" stroke="#C9A84C" stroke-width="2"/>
+            <!-- Center gem -->
+            <polygon points="70,28 88,45 88,60 70,68 52,60 52,45" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="1"/>
+            <polygon points="70,28 88,45 70,48" fill="#FFFFFF" opacity="0.5"/>
+            <polygon points="88,45 88,60 70,48" fill="#A8893A" opacity="0.6"/>
+            <polygon points="70,68 52,60 70,48" fill="#C9A84C" opacity="0.6"/>
+            <polygon points="52,45 52,60 70,48" fill="#E8D08A" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="product-badge">Bestseller</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Classic Solitaire Ring</div>
+        <div class="product-meta">Round Brilliant · Sterling Silver / 14k Gold</div>
+        <div class="product-row">
+          <div class="product-price">$89 <s>$180</s></div>
+          <button class="btn-cart">🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2: Halo Ring -->
+    <div class="product-card reveal" data-cat="ring">
+      <div class="product-img">
+        <div class="product-gem-wrap">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="70" cy="108" rx="38" ry="9" fill="none" stroke="#E8D08A" stroke-width="3.5"/>
+            <rect x="32" y="75" width="76" height="33" rx="0" fill="none" stroke="#E8D08A" stroke-width="3.5"/>
+            <ellipse cx="70" cy="75" rx="38" ry="9" fill="none" stroke="#E8D08A" stroke-width="3.5"/>
+            <!-- Halo ring small gems -->
+            <circle cx="70" cy="42" r="4" fill="#E8D08A" opacity="0.8"/>
+            <circle cx="85" cy="46" r="3" fill="#C9A84C" opacity="0.7"/>
+            <circle cx="55" cy="46" r="3" fill="#C9A84C" opacity="0.7"/>
+            <circle cx="90" cy="56" r="3" fill="#E8D08A" opacity="0.6"/>
+            <circle cx="50" cy="56" r="3" fill="#E8D08A" opacity="0.6"/>
+            <!-- Center cushion cut -->
+            <rect x="58" y="30" width="24" height="24" rx="4" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="1" transform="rotate(45 70 42)"/>
+            <polygon points="70,26 80,42 70,50 60,42" fill="#FFFFFF" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="product-badge">New</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Radiant Halo Ring</div>
+        <div class="product-meta">Cushion Cut · Rose Gold Plated</div>
+        <div class="product-row">
+          <div class="product-price">$129 <s>$260</s></div>
+          <button class="btn-cart">🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3: Pendant -->
+    <div class="product-card reveal" data-cat="pendant">
+      <div class="product-img">
+        <div class="product-gem-wrap">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <!-- Chain -->
+            <line x1="70" y1="10" x2="70" y2="32" stroke="#C9A84C" stroke-width="2"/>
+            <!-- Bail -->
+            <ellipse cx="70" cy="32" rx="8" ry="6" fill="none" stroke="#C9A84C" stroke-width="2"/>
+            <!-- Setting -->
+            <circle cx="70" cy="80" r="28" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
+            <!-- Prongs -->
+            <line x1="70" y1="53" x2="70" y2="58" stroke="#C9A84C" stroke-width="2"/>
+            <line x1="70" y1="102" x2="70" y2="107" stroke="#C9A84C" stroke-width="2"/>
+            <line x1="43" y1="80" x2="48" y2="80" stroke="#C9A84C" stroke-width="2"/>
+            <line x1="92" y1="80" x2="97" y2="80" stroke="#C9A84C" stroke-width="2"/>
+            <!-- Heart gem -->
+            <path d="M70,95 L52,72 Q52,57 65,57 Q70,57 70,63 Q70,57 75,57 Q88,57 88,72 Z" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="0.8"/>
+            <path d="M70,65 Q68,60 65,59 Q60,59 60,65 L70,80Z" fill="#FFFFFF" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Eternal Heart Pendant</div>
+        <div class="product-meta">Heart Cut · 18k Gold Plated · 18" Chain</div>
+        <div class="product-row">
+          <div class="product-price">$69 <s>$140</s></div>
+          <button class="btn-cart">🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4: Eternity Band -->
+    <div class="product-card reveal" data-cat="ring">
+      <div class="product-img">
+        <div class="product-gem-wrap">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <!-- Wide band -->
+            <ellipse cx="70" cy="95" rx="48" ry="12" fill="none" stroke="#C9A84C" stroke-width="4"/>
+            <rect x="22" y="55" width="96" height="40" fill="none" stroke="#C9A84C" stroke-width="4"/>
+            <ellipse cx="70" cy="55" rx="48" ry="12" fill="none" stroke="#C9A84C" stroke-width="4"/>
+            <!-- Gems along band -->
+            <polygon points="35,55 42,45 49,55 42,65" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="0.8"/>
+            <polygon points="52,55 59,45 66,55 59,65" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="0.8"/>
+            <polygon points="69,55 76,45 83,55 76,65" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="0.8"/>
+            <polygon points="86,55 93,45 100,55 93,65" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="0.8"/>
+            <polygon points="103,55 110,45 117,55 110,65" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="0.8"/>
+          </svg>
+        </div>
+        <div class="product-badge">Popular</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Infinity Eternity Band</div>
+        <div class="product-meta">Princess Cut Row · White Gold Plated</div>
+        <div class="product-row">
+          <div class="product-price">$149 <s>$300</s></div>
+          <button class="btn-cart">🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5: Oval Pendant -->
+    <div class="product-card reveal" data-cat="pendant">
+      <div class="product-img">
+        <div class="product-gem-wrap">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <line x1="70" y1="10" x2="70" y2="32" stroke="#C9A84C" stroke-width="2"/>
+            <ellipse cx="70" cy="32" rx="8" ry="6" fill="none" stroke="#C9A84C" stroke-width="2"/>
+            <ellipse cx="70" cy="80" rx="30" ry="40" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="1.5"/>
+            <ellipse cx="70" cy="68" rx="14" ry="20" fill="#FFFFFF" opacity="0.2"/>
+            <line x1="70" y1="41" x2="70" y2="55" stroke="#E8D08A" stroke-width="0.8" opacity="0.5"/>
+            <line x1="48" y1="62" x2="58" y2="70" stroke="#E8D08A" stroke-width="0.8" opacity="0.5"/>
+            <line x1="92" y1="62" x2="82" y2="70" stroke="#E8D08A" stroke-width="0.8" opacity="0.5"/>
+            <line x1="70" y1="105" x2="70" y2="115" stroke="#E8D08A" stroke-width="0.8" opacity="0.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Luminous Oval Drop</div>
+        <div class="product-meta">Oval Cut · Sterling Silver · 16" Chain</div>
+        <div class="product-row">
+          <div class="product-price">$59 <s>$120</s></div>
+          <button class="btn-cart">🛒</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6: Bridal Set -->
+    <div class="product-card reveal" data-cat="set">
+      <div class="product-img">
+        <div class="product-gem-wrap">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <!-- Two rings -->
+            <ellipse cx="52" cy="108" rx="30" ry="8" fill="none" stroke="#C9A84C" stroke-width="3"/>
+            <rect x="22" y="78" width="60" height="30" fill="none" stroke="#C9A84C" stroke-width="3"/>
+            <ellipse cx="52" cy="78" rx="30" ry="8" fill="none" stroke="#C9A84C" stroke-width="3"/>
+            <!-- Small gems on band -->
+            <circle cx="36" cy="78" r="3" fill="#E8D08A"/>
+            <circle cx="52" cy="78" r="3" fill="#E8D08A"/>
+            <circle cx="68" cy="78" r="3" fill="#E8D08A"/>
+
+            <ellipse cx="95" cy="110" rx="30" ry="8" fill="none" stroke="#E8D08A" stroke-width="3"/>
+            <rect x="65" y="70" width="60" height="40" fill="none" stroke="#E8D08A" stroke-width="3"/>
+            <ellipse cx="95" cy="70" rx="30" ry="8" fill="none" stroke="#E8D08A" stroke-width="3"/>
+            <!-- Center stone -->
+            <polygon points="95,38 110,52 110,65 95,72 80,65 80,52" fill="url(#gemGrad)" stroke="#E8D08A" stroke-width="1"/>
+            <polygon points="95,38 110,52 95,55" fill="#FFFFFF" opacity="0.5"/>
+            <polygon points="110,52 110,65 95,55" fill="#A8893A" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="product-badge">Best Value</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Bridal Duo Set</div>
+        <div class="product-meta">Engagement + Band · 14k Gold Plated</div>
+        <div class="product-row">
+          <div class="product-price">$199 <s>$400</s></div>
+          <button class="btn-cart">🛒</button>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /product-grid -->
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="section-eyebrow" style="justify-content:center;">Real Stories</div>
+  <h2 class="section-title reveal">What Our Customers <em>Say</em></h2>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">I ordered the solitaire ring and I cannot believe the quality for the price. My friends all thought it was a real diamond. Abdul's pieces are genuinely stunning.</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-name">— Sarah M., Houston TX</div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">Got the bridal set for my proposal. She said yes! The set is absolutely beautiful and arrived quickly. Packaging was luxurious and made the whole unboxing feel special.</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-name">— James R., Dallas TX</div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">I was skeptical about moissanite, but the heart pendant from Eternal Elegance changed everything. Sparkles like crazy. Will definitely be coming back for more.</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-name">— Aisha K., Austin TX</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-eyebrow" style="justify-content:center;">Simple &amp; Seamless</div>
+  <h2 class="section-title reveal" style="text-align:center;">How It <em>Works</em></h2>
+  <div class="how-steps">
+    <div class="step reveal">
+      <div class="step-num">01</div>
+      <div class="step-title">Browse</div>
+      <p class="step-desc">Explore our curated collection of rings, pendants, and sets at honest prices.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">02</div>
+      <div class="step-title">Customize</div>
+      <p class="step-desc">Choose your metal, stone size, and finish. Every piece tailored to you.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">03</div>
+      <div class="step-title">Order</div>
+      <p class="step-desc">Secure checkout with multiple payment options. Confirmation in minutes.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">04</div>
+      <div class="step-title">Shine</div>
+      <p class="step-desc">Delivered in luxury gift packaging to your door, ready to be treasured.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISE BANNER -->
+<div class="promise">
+  <div class="promise-text">
+    <h2>Our Promise to You</h2>
+    <p>Every piece backed by our lifetime quality guarantee.</p>
+  </div>
+  <div class="promise-perks">
+    <div class="perk">
+      <div class="perk-icon">🚚</div>
+      <div class="perk-label">Free Shipping<br>on all orders</div>
+    </div>
+    <div class="perk">
+      <div class="perk-icon">🔄</div>
+      <div class="perk-label">30-Day<br>Easy Returns</div>
+    </div>
+    <div class="perk">
+      <div class="perk-icon">✨</div>
+      <div class="perk-label">Lifetime<br>Guarantee</div>
+    </div>
+    <div class="perk">
+      <div class="perk-icon">🔒</div>
+      <div class="perk-label">Secure<br>Checkout</div>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="contact">
+  <div class="section-eyebrow" style="justify-content:center;">Stay in the Loop</div>
+  <h2 class="section-title reveal">Get <em>Exclusive</em> Offers</h2>
+  <p>Be first to know about new arrivals, limited sales, and styling inspiration — delivered to your inbox.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Your email address">
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <div class="logo">Eternal <span>Elegance</span><br><small style="font-size:0.55em;letter-spacing:0.25em;color:var(--soft);font-style:normal;font-weight:300;">BY ABDUL</small></div>
+    <p>Luxury moissanite jewelry for every love story. Affordable, ethical, unforgettable.</p>
+    <div class="socials">
+      <a class="social-btn" href="#">f</a>
+      <a class="social-btn" href="#">in</a>
+      <a class="social-btn" href="#">ig</a>
+      <a class="social-btn" href="#">tw</a>
+    </div>
+  </div>
+  <div class="footer-col">
+    <h4>Shop</h4>
+    <ul>
+      <li><a href="#">All Rings</a></li>
+      <li><a href="#">All Pendants</a></li>
+      <li><a href="#">Bridal Sets</a></li>
+      <li><a href="#">New Arrivals</a></li>
+      <li><a href="#">Sale</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4>Help</h4>
+    <ul>
+      <li><a href="#">Ring Size Guide</a></li>
+      <li><a href="#">Shipping Info</a></li>
+      <li><a href="#">Returns</a></li>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4>Contact</h4>
+    <ul>
+      <li><a href="mailto:hello@eternalelegance.com">hello@eternalelegance.com</a></li>
+      <li><a href="#">WhatsApp Us</a></li>
+      <li><a href="#">DM on Instagram</a></li>
+      <li><a href="#">Mon–Sat 9am–8pm</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <span>© 2025 Eternal Elegance by Abdul. All rights reserved.</span>
+  <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+</div>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 60);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Product filtering
+  function filterProducts(cat, btn) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.product-card').forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Cart button interactivity
+  document.querySelectorAll('.btn-cart').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const orig = this.textContent;
+      this.textContent = '✓';
+      this.style.background = 'var(--gold)';
+      this.style.color = 'white';
+      setTimeout(() => {
+        this.textContent = orig;
+        this.style.background = '';
+        this.style.color = '';
+      }, 1500);
+    });
+  });
+
+  // Newsletter
+  document.querySelector('.newsletter-form button').addEventListener('click', function() {
+    const input = document.querySelector('.newsletter-form input');
+    if (input.value.includes('@')) {
+      this.textContent = 'Subscribed!';
+      this.style.background = 'var(--gold)';
+      input.value = '';
+      setTimeout(() => { this.textContent = 'Subscribe'; this.style.background = ''; }, 2500);
+    } else {
+      input.style.border = '1px solid tomato';
+      setTimeout(() => input.style.border = '', 1500);
+    }
+  });
+</script>
+</body>
+</html>
